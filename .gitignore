@@ -1,0 +1,16 @@
+# Installed dependencies and generated output
+/node_modules/
+/dist/
+/coverage/
+
+# Local configuration and secrets
+.env
+.env.*
+!.env.example
+
+# Logs and editor settings
+*.log
+/.idea/
+/.vscode/
+.DS_Store
+Thumbs.db
